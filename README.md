@@ -33,18 +33,26 @@ Post-Quantum Cryptography (PQC) performance, memory, and correctness benchmarks 
 ├── docs/
 │   └── env_summary.md
 └── runs/                       # Raw 3-run CSVs & run manifests (if tracked)
-Quick Start
+```
+
+## Quick Start
 1. Install Dependencies
 liboqs 0.16.0 must be available system-wide (or auto-built on first import oqs when PYOQS_VERSION=0.16.0 is set). Then install the Python packages:
 
 Bash
+```
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
 2. Run the Correctness & Tamper-Rejection Smoke Test
 Bash
+```
 python code/smoke_pqc.py
+```
 3. Regenerate the Comparison Charts
 Bash
+```
 python plot_results.py
 Outputs latency_comparison.png and memory_comparison.png separating ML-KEM from signature families.
+```
