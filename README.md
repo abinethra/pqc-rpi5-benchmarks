@@ -54,5 +54,5 @@ python code/smoke_pqc.py
 Bash
 ```
 python plot_results.py
-Outputs latency_comparison.png and memory_comparison.png separating ML-KEM from signature families.
 ```
+Outputs latency_comparison.png and memory_comparison.png separating ML-KEM from signature families.
