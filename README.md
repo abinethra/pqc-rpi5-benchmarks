@@ -2,7 +2,7 @@
 
 Post-Quantum Cryptography (PQC) performance, memory, and correctness benchmarks of NIST-standardized primitives (`ML-KEM-512/768/1024`, `ML-DSA-44/65/87`, and all 12 `SLH_DSA_PURE_*` parameter sets) executed on a Raspberry Pi 5 (`RBP2`).
 
-- **Full Audit Report (Google Doc, V3):** [Post-Quantum Cryptography (PQC) Benchmarking & Audit Report (V3)](https://docs.google.com/document/d/1KupItUoJn_koaclJYD3EftHevPhEGTqdrPi6cDnhAr4/edit?usp=drivesdk&ouid=107200070925437600814)
+- **Full Audit Report (Google Doc, V3):** [Post-Quantum Cryptography (PQC) Benchmarking & Audit Report (V3)](https://drive.google.com/file/d/1-HF5VndNaw48TXMIJ0mAS7ZRuXw-xNjZ/view?usp=drivesdk)
 - **Local Report Copy:** `pqc_comparative_report_v3.md`
 - **Audit Status:** Items **#1–#9 Pass** (3-run vs. aggregate diff verified: `time: rows=54, max_rel_diff=0.032486`; `resource: rows=54, max_rel_diff=0.144871`)
 
